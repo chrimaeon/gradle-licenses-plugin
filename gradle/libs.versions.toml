@@ -8,19 +8,19 @@ gradle-pluginPublish = "com.gradle.plugin-publish:2.2.1"
 kotlinx-kover = "org.jetbrains.kotlinx.kover:0.9.11"
 jetbrains-changelog = "org.jetbrains.changelog:2.5.0"
 buildconfig = { id = "com.github.gmazzo.buildconfig", version = "6.1.2" }
-poko = { id = "dev.drewhamilton.poko", version = "0.23.2"}
+poko = { id = "dev.drewhamilton.poko", version = "0.23.2" }
 
 [versions]
 
 kotlin = "2.5.0"
-xmlunit = "2.14.0"
-gradle = "9.9.3"
-maven = "3.10.2"
+xmlunit = "2.14.1"
+gradle = "9.9.4"
+maven = "3.10.3"
 jacoco = "0.8.14"
 
 [libraries]
 
-android-gradle-plugin = "com.android.tools.build:gradle-api:9.5.1"
+android-gradle-plugin = "com.android.tools.build:gradle-api:9.5.3"
 kotlin-multiplatform-plugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
 kotlinx-serialization = "org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0"
 apache-commons-csv = "org.apache.commons:commons-csv:1.14.1"

@@ -5,6 +5,8 @@
 ### Added
 
 ### Changed
+- Use Reporting Plugin
+- Update Dependencies
 
 ### Deprecated
 
